@@ -3,6 +3,7 @@
 **Overbooking policies and cancellation prediction for a city hotel and a resort in Portugal**
 
 MMGMT 722: Data Analytics using Python - McMaster University - Fall 2026
+
 Ethan Ram - Suchana Das - Hanna Nguyen - Amarachi Chukwu - Shrey Kumar
 
 ---
